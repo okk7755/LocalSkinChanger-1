@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "localskinchanger",
+  "version": "${version}",
+  "name": "Local Skin Changer",
+  "description": "Ändert Spieler-Skins nur lokal auf deinem Client.",
+  "authors": ["LocalSkinChanger"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "de.chatgpt.localskinchanger.LocalSkinChangerClient"
+    ]
+  },
+  "mixins": [
+    "localskinchanger.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
